@@ -128,6 +128,10 @@ _The Prototype Fund is a collaboration between the Open Knowledge Foundation Ger
 http://www.puffinfoundation.org/grants-info.html <br>
 _Up to $2,500 for emerging artists whose works might have difficulty being aired due to their genre and/or social philosophy._
 
+## SF Travel Grants
+https://sftravelgrants.com/ <br>
+_For people building solo who want to visit San Francisco. SF Travel Grants will cover a round-trip flight and accommodation for seven nights. Recipients must qualify based on financial need._
+
 ## Science Debate
 https://sciencedebate.org/minigrants.html <br>
 _$1,000-$3,000 "mini grants" for community organizers and science policy advocates across the United States, particularly those who organize efforts and coordinate the mobilization of people to promote discussion of science policy by electoral candidates. Science Debate is a nonpartisan organization._
