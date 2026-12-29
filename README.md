@@ -12,9 +12,9 @@ _$1K grants for high school, college students, and dropouts to launch projects t
 http://5x5night.com/ <br>
 _5x5 Night takes place once a month. The community votes on the ideas that will be presented at the event. The selected creators explain a $5,000 step that will move the idea forward, and will meet people who can help._
 
-## Arraig Grants (formerly Éire Ventures)
-https://arraig.com/micro-grants/ <br>
-_$500 microgrants for individuals and entrepreneurs focused on international markets, revenue/profitability, and an exploratory approach._
+## Arraig Grants
+https://arraig.com/ <br>
+_$500 microgrants for aspiring or early entrepreneurs worldwide working on technical projects, with optional $10k+ investments._
 
 ## ACX Grants
 https://www.astralcodexten.com/p/acx-grants-results-2024 <br>
@@ -148,9 +148,6 @@ _$250-$1000 grants to support under-funded, small organizations and projects pro
 https://thielfellowship.org/ <br>
 _$100,000 over two years for young people who want to build new things. Thiel Fellows skip or stop out of college to receive a $100,000 grant and support from the Thiel Foundation’s network of founders, investors, and scientists._
 
-## Trelis AI Grants
-https://trelis.com/trelis-ai-grants/ <br>
-_$500 grants for individuals pursuing advances in the field of AI models, such as training, inferencing, and fine-tuning._
 
 ## Unitary Fund
 http://unitary.fund/ <br>
